@@ -1,13 +1,13 @@
 {
-  "name": "My Movies",
-  "version": "1.0.0",
+  "name": "My English Movies",
+  "version": "1.0.1",
   "description": "Four movie stream providers for Nuvio.",
   "author": "Dawit8722",
   "scrapers": [
     {
-      "id": "vidlink",
-      "name": "VidLink",
-      "description": "Finds movie streams through VidLink.",
+      "id": "vidfast",
+      "name": "VidFast",
+      "description": "Finds movie streams through VidFast.",
       "version": "1.0.0",
       "author": "Dawit8722",
       "supportedTypes": [

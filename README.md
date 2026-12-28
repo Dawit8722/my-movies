@@ -1,7 +1,7 @@
-# My Movies
+# My English Movies
 
 A tiny Nuvio local-scraper repository with four independently toggleable movie
-providers: VidLink, VidNest, VixSrc, and DooFlix.
+providers: VidFast, VidNest, VixSrc, and DooFlix.
 
 ## Install in Nuvio
 
